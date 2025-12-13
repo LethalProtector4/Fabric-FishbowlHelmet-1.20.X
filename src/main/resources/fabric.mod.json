@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "fishbowlhelmetmod",
+	"version": "${version}",
+	"name": "Fishbowl Helmet Mod",
+	"description": "This is a mod made by me :)",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/fishbowlhelmetmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.everett.fishbowlhelmetmod.FishbowlHelmetMod"
+		],
+		"client": [
+			"net.everett.fishbowlhelmetmod.FishbowlHelmetModClient"
+		],
+		"fabric-datagen": [
+			"net.everett.FishbowlHelmetMod.FishbowlHelmetModDataGenerator"
+		]
+	},
+	"mixins": [
+		"fishbowlhelmetmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.14.21",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
